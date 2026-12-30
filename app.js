@@ -90,7 +90,9 @@
           '<span class="code-chip">' + esc(course.code) + "</span>" +
           (count === 0
             ? '<span class="count-badge">مفيش عناصر</span>'
-            : '<span class="count-badge"><b>' + count + "</b> " + (count === 1 ? "عنصر واحد" : count <= 10 ? "عناصر" : "عنصر") + "</span>") +
+            : count === 1
+              ? '<span class="count-badge">عنصر واحد</span>'
+              : '<span class="count-badge"><b>' + count + "</b> " + (count <= 10 ? "عناصر" : "عنصر") + "</span>") +
         "</div>" +
         '<div class="course-name">' +
           '<span class="ar">' + esc(course.nameAr) + "</span>" +
