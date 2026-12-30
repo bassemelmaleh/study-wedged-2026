@@ -1,0 +1,281 @@
+{
+  "site": {
+    "title": "مكتبة المذاكرة",
+    "subtitle": "كل اللي اتعمل لك في ترم Fall 2026: فيديوهات، PDFs، وملفات، مرتب بالكورس.",
+    "semester": "Fall 2026"
+  },
+  "courses": [
+    {
+      "id": "data-mining",
+      "code": "AIE323",
+      "nameAr": "تنقيب البيانات",
+      "nameEn": "Data Mining",
+      "accent": "#f0b429",
+      "items": [
+        {
+          "title": "Quiz 3: حل كامل للـ Worked Examples",
+          "type": "video",
+          "date": "2026-12-23",
+          "desc": "حل كل أسئلة الـ Quiz 3 على ملف الـ PDF، خطوة بخطوة.",
+          "driveId": "1Op0sBYeMwPjnd8sMtCxLoKl5WJEnqxN1"
+        },
+        {
+          "title": "Lecture 7: Classification I (أمثلة محلولة)",
+          "type": "video",
+          "date": "2026-12-23",
+          "desc": "شرح وحل أمثلة الليكتشر 7: Classification I.",
+          "driveId": "188p1UT2nL0CvV_gZd9czY-fugAbq7o4h"
+        },
+        {
+          "title": "Lecture 8: Rule-Based Classification (أمثلة محلولة)",
+          "type": "video",
+          "date": "2026-12-23",
+          "desc": "شرح وحل أمثلة الليكتشر 8: Rule-Based Classification.",
+          "driveId": "1mrOSFxuv9oLfDe4E-3S2JO08qL7SjF1d"
+        },
+        {
+          "title": "DM Quiz 3: Worked Examples (Lecture 7 + 8)",
+          "type": "pdf",
+          "date": "2026-12-23",
+          "desc": "ملف الأسئلة اللي فيديو الحل بيشتغل عليه.",
+          "driveId": "1S4mLfhL3uBbspvywVmCHr43tfUveQjNz"
+        },
+        {
+          "title": "شرح المشروع · جزء 1: جولة في الكود",
+          "type": "video",
+          "date": "2026-12-15",
+          "desc": "جولة في كود المشروع على GitHub من أول لآخر.",
+          "driveId": "1KYYbxd-mIJCdnukZUqCI3ehmWQCNuXvi"
+        },
+        {
+          "title": "شرح المشروع · جزء 2",
+          "type": "video",
+          "date": "2026-12-15",
+          "desc": "الجزء التاني من شرح المشروع، للتحضير للمناقشة.",
+          "driveId": "1yNvyrIC8mRrwfN_vOHXrRtZKq34MI9Xf"
+        },
+        {
+          "title": "Person 1 · الافتتاحية والبيانات",
+          "type": "video",
+          "date": "2026-12-16",
+          "desc": "أول جزء من نصيبك في المناقشة: تفتح الكلام وتشرح البيانات.",
+          "driveId": "1Kt2r0I-L9uGhtarO2_6IvoUWUnO5QCba"
+        },
+        {
+          "title": "Person 1 · الدقيقتين (بصوت)",
+          "type": "video",
+          "date": "2026-12-16",
+          "desc": "نسخة صوتية لجزء الدقيقتين، تتسمع وتحفظها.",
+          "driveId": "1UtmonjMr0PEVb-eL3yZwaedNDFDkCWo3"
+        },
+        {
+          "title": "Person 1 · أسئلة وأجوبة",
+          "type": "video",
+          "date": "2026-12-16",
+          "desc": "الأسئلة المتوقعة من المعيدة وإزاي ترد عليها.",
+          "driveId": "1bCMvF5dKKPKyNfSPBqmpGTu7wBIK4lxT"
+        },
+        {
+          "title": "Person 1 · السكريبت المكتوب + Q&A",
+          "type": "pdf",
+          "date": "2026-12-16",
+          "desc": "نص مكتوب لجزء Person 1 مع الأسئلة المتوقعة.",
+          "driveId": "1RAYcv_wNI5F57U5FiNxAN5-3PcP1Kv7J"
+        }
+      ]
+    },
+    {
+      "id": "health-and-livability",
+      "code": "PHS071",
+      "nameAr": "الصحة وجودة الحياة",
+      "nameEn": "Health and Livability",
+      "accent": "#4ade80",
+      "note": "فيديوهات الكورس ده على حسابك التاني (bassemaymanps@gmail.com). عشان تفتح من هنا، لازم تكون داخل بالحساب ده على نفس البراوزر.",
+      "items": [
+        {
+          "title": "الليكتشر 1: ليه الصحة والـ Livability",
+          "type": "video",
+          "date": "2026-12-19",
+          "desc": "أول محاضرة: يعني إيه Health and Livability وليه بنذاكرها.",
+          "driveId": "1gjx5ga5_rMyLwb1bKKFGiPkxAlJOQL1p"
+        },
+        {
+          "title": "مراجعة أسئلة الليكتشر 1",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "أسئلة الليكتشر الأول وإجاباتها.",
+          "driveId": "1DDJccRNHBnydWYwKDcX-LlBgrmBKz6xO"
+        },
+        {
+          "title": "الليكتشر 2: Health Promotion and Healthy Settings",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "تعزيز الصحة والـ Healthy Settings.",
+          "driveId": "1fYE3QAJv9kIDFxOYwt8ATQMPZO___mfQ"
+        },
+        {
+          "title": "مراجعة أسئلة الليكتشر 2",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "أسئلة الليكتشر التاني وإجاباتها.",
+          "driveId": "1ESMqqXvNGq3QjJv-i3szTfEgSC3WXSmi"
+        },
+        {
+          "title": "الليكتشر 3: Social Determinants of Health",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "العوامل الاجتماعية اللي بتحدد الصحة.",
+          "driveId": "1Q7ifIc_rQR2CDmpkl53bb6FY3x44uCAa"
+        },
+        {
+          "title": "الليكتشر 4: Built Environment and Health",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "البيئة العمرانية وأثرها على الصحة.",
+          "driveId": "1yL1ZaIMarpdhOBA7Cmnf2QEMtJLmvTIl"
+        },
+        {
+          "title": "الليكتشر 5: Mental Health and Academic Environments",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "الصحة النفسية في بيئة الدراسة.",
+          "driveId": "1QUVHmE412TtWUGKmS55l7CN0zpWOTg7n"
+        },
+        {
+          "title": "الليكتشر 6: Physical Activity and Campus Life",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "النشاط البدني وحياة الكامبس.",
+          "driveId": "1V3-Wy0fn0GHZlasAyPl5vsXj3X2GW2zC"
+        },
+        {
+          "title": "الليكتشر 7: Food Systems, Health and Livability",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "أنظمة الأكل وعلاقتها بالصحة وجودة الحياة.",
+          "driveId": "1H9zgExlK37EqCl-fqoLlxOD7aasiwMJI"
+        },
+        {
+          "title": "الليكتشر 8: Equity, Inclusion and Universal Access",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "العدالة والشمول والوصول للجميع.",
+          "driveId": "1VkABFBxPDq68FEPm_OwMouuGcMHzU1-n"
+        },
+        {
+          "title": "الليكتشر 9: Environmental Sustainability and Planetary Health",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "الاستدامة البيئية وصحة الكوكب.",
+          "driveId": "13lNo79VwMi17avMmqfW1eYJrnx8tjuzp"
+        },
+        {
+          "title": "الليكتشر 10: Measuring Livability",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "إزاي بنقيس الـ Livability.",
+          "driveId": "1o7Y_SMAGePcAW_DGBJ7_kSiRKdltY81K"
+        },
+        {
+          "title": "الليكتشر 11: Governance, Policy and Participation",
+          "type": "video",
+          "date": "2026-12-18",
+          "desc": "الحوكمة والسياسات والمشاركة.",
+          "driveId": "10NDJ-VXJFdqI1RaNugh9jAPrdGd3-oZL"
+        }
+      ]
+    },
+    {
+      "id": "cloud-computing",
+      "code": "CSE363",
+      "nameAr": "الحوسبة السحابية",
+      "nameEn": "Cloud Computing",
+      "accent": "#38bdf8",
+      "items": [
+        {
+          "title": "ModelHub: شرح B2 + C4 (النسخة المعاد تسجيلها)",
+          "type": "video",
+          "date": "2026-12-20",
+          "desc": "شرح كامل لمهام B2 وC4 بصوت مصري، بعد إعادة التسجيل.",
+          "driveId": "1y5cpQcEuBhLK3MLXsktKciGvpYoaiolc"
+        },
+        {
+          "title": "ModelHub · جزء 1 من 2",
+          "type": "video",
+          "date": "2026-12-20",
+          "desc": "النصف الأول من شرح ModelHub.",
+          "driveId": "11bnMjjpZ6y-HuWiqPVIC4sbZ5_2CmmXd"
+        },
+        {
+          "title": "ModelHub · جزء 2 من 2",
+          "type": "video",
+          "date": "2026-12-20",
+          "desc": "النصف التاني من شرح ModelHub.",
+          "driveId": "1Z6MlCbwCCgYMxZrdGDME0FWTAFETAQWO"
+        },
+        {
+          "title": "ModelHub · نسخة بصوت تاني",
+          "type": "video",
+          "date": "2026-12-20",
+          "desc": "نسخة إضافية من نفس الشرح بصوت مختلف.",
+          "driveId": "1AqMNv2q8ywKbFnNSRk9TcAQpCHMp1aGq"
+        }
+      ]
+    },
+    {
+      "id": "nlp",
+      "code": "AIE241",
+      "nameAr": "معالجة اللغات الطبيعية",
+      "nameEn": "Natural Language Processing",
+      "accent": "#a78bfa",
+      "items": [
+        {
+          "title": "Attention Is All You Need: العرض التقديمي",
+          "type": "link",
+          "date": "2026-12-21",
+          "desc": "سلايدات العرض التقديمي (PowerPoint) على درايف.",
+          "url": "https://drive.google.com/file/d/1LPKyIxiKPc655xr5TTSoMDeY80S5zKov/view"
+        },
+        {
+          "title": "Transformer Blue",
+          "type": "pdf",
+          "date": "2026-12-21",
+          "desc": "ملف PDF عن الـ Transformer، اتعمل مع تجهيز العرض.",
+          "driveId": "1AkUdqF0u6WMgTGrcwsTf_Z4YZhRNmNnG"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "code": "CSE344",
+      "nameAr": "مقدمة في الأمن السيبراني",
+      "nameEn": "Introduction to Cybersecurity",
+      "accent": "#fb7185",
+      "items": [
+        {
+          "title": "CSE344 Lecture 7: Authentication, Anonymity and Privacy",
+          "type": "video",
+          "date": "2026-12-30",
+          "desc": "شرح الليكتشر 7 كامل: Authentication وAnonymity وPrivacy.",
+          "driveId": "1N4byiHREwcBgWDTxiYCLY0laY_cmZWmr"
+        }
+      ]
+    },
+    {
+      "id": "dsp",
+      "code": "ELE432",
+      "nameAr": "معالجة الإشارات الرقمية",
+      "nameEn": "Digital Signal Processing",
+      "accent": "#fbbf24",
+      "items": []
+    },
+    {
+      "id": "communication-systems",
+      "code": "ELE232",
+      "nameAr": "نظم الاتصالات",
+      "nameEn": "Communication Systems",
+      "accent": "#2dd4bf",
+      "items": []
+    }
+  ]
+}
